@@ -1,6 +1,6 @@
-# Deal Analyzer — public pages
+# Rental Deal Underwriter — public pages
 
-Privacy policy and support pages for the Deal Analyzer iPhone app, served by GitHub Pages:
+Privacy policy and support pages for the Rental Deal Underwriter iPhone app, served by GitHub Pages:
 
 - https://liudanielusc.github.io/deal-analyzer-app/privacy.html
 - https://liudanielusc.github.io/deal-analyzer-app/support.html
